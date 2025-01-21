@@ -1,0 +1,2 @@
+# Dependencies
+This code requires Pybullet. A mildly outdated but helpful article on how to install Pybullet on Windows can be found here: https://deepakjogi.medium.com/how-to-install-pybullet-physics-simulation-in-windows-e1f16baa26f6
